@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruta Futuro - Tu camino hacia el éxito educativo y profesional</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-route"></i>
+                    <span>Ruta Futuro</span>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="#inicio" class="nav-link active">Inicio</a>
+                    <a href="#carreras" class="nav-link">Carreras</a>
+                    <a href="#cursos" class="nav-link">Cursos</a>
+                    <a href="#becas" class="nav-link">Becas</a>
+                    <a href="#sena" class="nav-link">SENA</a>
+                    <a href="#test" class="nav-link">Test Vocacional</a>
+                    <a href="#contacto" class="nav-link">Contacto</a>
+                </div>
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Encuentra tu <span class="highlight">Ruta Futuro</span></h1>
+            <p class="hero-subtitle">El portal educativo más completo con carreras universitarias, cursos técnicos, becas y programas del SENA. Más de 1,500 opciones educativas verificadas.</p>
+            <div class="hero-search">
+                <input type="text" placeholder="¿Qué quieres estudiar? Ej: Medicina, Programación, Marketing..." class="search-input">
+                <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                    Buscar
+                </button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="1560">0</span>
+                    <span class="stat-label">Programas Educativos</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="324">0</span>
+                    <span class="stat-label">Becas Disponibles</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="78">0</span>
+                    <span class="stat-label">Instituciones</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="95">0</span>
+                    <span class="stat-label">% de Satisfacción</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="floating-card card-1">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Carreras Universitarias</span>
+            </div>
+            <div class="floating-card card-2">
+                <i class="fas fa-book"></i>
+                <span>Cursos Técnicos</span>
+            </div>
+            <div class="floating-card card-3">
+                <i class="fas fa-award"></i>
+                <span>Becas Activas</span>
+            </div>
+            <div class="floating-card card-4">
+                <i class="fas fa-university"></i>
+                <span>Programas SENA</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carreras Universitarias Section -->
+    <section id="carreras" class="section">
+        <div class="container">
+            <h2 class="section-title">Carreras Universitarias</h2>
+            <p class="section-subtitle">Descubre más de 200 carreras profesionales en las mejores instituciones del país</p>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Todas las Áreas</button>
+                <button class="filter-btn" data-filter="ingenieria">Ingenierías</button>
+                <button class="filter-btn" data-filter="ciencias">Ciencias Básicas</button>
+                <button class="filter-btn" data-filter="humanidades">Humanidades</button>
+                <button class="filter-btn" data-filter="salud">Ciencias de la Salud</button>
+                <button class="filter-btn" data-filter="economicas">Ciencias Económicas</button>
+                <button class="filter-btn" data-filter="artes">Artes y Diseño</button>
+            </div>
+
+            <div class="careers-grid">
+                <!-- Ingenierías -->
+                <div class="career-card" data-category="ingenieria">
+                    <div class="career-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Ingeniería de Software</h3>
+                    <p>Desarrolla aplicaciones innovadoras y sistemas inteligentes. Alta demanda laboral con salarios competitivos.</p>
+                    <div class="career-info">
+                        <span class="duration"><i class="fas fa-clock"></i> 5 años (10 semestres)</span>
+                        <span class="modality"><i class="fas fa-graduation-cap"></i> Presencial/Virtual</span>
+                    </div>
+                    <div class="career-salary">
+                        <i class="fas fa-money-bill-wave"></i>
+                        Salario promedio: $3.5M - $8M
+                    </div>
+                    <button class="btn btn-primary career-details" data-career="software">Ver Plan de Estudios</button>
+                </div>
+
+                <div class="career-card" data-category="ingenieria">
+                    <div class="career-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Ingeniería Industrial</h3>
+                    <p>Optimiza procesos productivos y mejora la eficiencia organizacional en cualquier sector.</p>
+                    <div class="career-info">
+                        <span class="duration"><i class="fas fa-clock"></i> 5 años</span>
+                        <span class="modality"><i class="fas fa-graduation-cap"></i> Presencial</span>
+                    </div>
+                    <div class="career-salary">
+                        <i class="fas fa-money-bill-wave"></i>
+                        Salario promedio: $3.8M - $7.5M
+                    </div>
+                    <button class="btn btn-primary career-details" data-career="industrial">Ver Plan de Estudios</button>
+                </div>
+
+                <!-- Ciencias de la Salud -->
+                <div class="career-card" data-category="salud">
+                    <div class="career-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Medicina</h3>
+                    <p>Formación integral en ciencias médicas con enfoque en investigación y práctica clínica.</p>
+                    <div class="career-info">
+                        <span class="duration"><i class="fas fa-clock"></i> 6 años + especialización</span>
+                        <span class="modality"><i class="fas fa-graduation-cap"></i> Presencial</span>
+                    </div>
+                    <div class="career-salary">
+                        <i class="fas fa-money-bill-wave"></i>
+                        Salario promedio: $4M - $15M
+                    </div>
+                    <button class="btn btn-primary career-details" data-career="medicina">Ver Plan de Estudios</button>
+                </div>
+
+                <div class="career-card" data-category="salud">
+                    <div class="career-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Enfermería</h3>
+                    <p>Cuidado integral del paciente, gestión en servicios de salud y liderazgo en equipos médicos.</p>
+                    <div class="career-info">
+                        <span class="duration"><i class="fas fa-clock"></i> 5 años</span>
+                        <span class="modality"><i class="fas fa-graduation-cap"></i> Presencial</span>
+                    </div>
+                    <div class="career-salary">
+                        <i class="fas fa-money-bill-wave"></i>
+                        Salario promedio: $2.5M - $5M
+                    </div>
+                    <button class="btn btn-primary career-details" data-career="enfermeria">Ver Plan de Estudios</button>
+                </div>
+
+                <!-- Ciencias Económicas -->
+                <div class="career-card" data-category="economicas">
+                    <div class="career-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Administración de Empresas</h3>
+                    <p>Gestión estratégica, emprendimiento y liderazgo organizacional con visión global.</p>
+                    <div class="career-info">
+                        <span class="duration"><i class="fas fa-clock"></i> 4 años</span>
+                        <span class="modality"><i class="fas fa-graduation-cap"></i> Presencial/Virtual</span>
+                    </div>
+                    <div class="career-salary">
+                        <i class="fas fa-money-bill-wave"></i>
+                        Salario promedio: $3M - $6M
+                    </div>
+                    <button class="btn btn-primary career-details" data-career="administracion">Ver Plan de Estudios</button>
+                </div>
+
+                <div class="career-card" data-category="economicas">
+                    <div class="career-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Economía</h3>
+                    <p>Análisis de mercados, políticas económicas y desarrollo sostenible con enfoque cuantitativo.</p>
+                    <div class="career-info">
+                        <span class="duration"><i class="fas fa-clock"></i> 5 años</span>
+                        <span class="modality"><i class="fas fa-graduation-cap"></i> Presencial</span>
+                    </div>
+                    <div class="career-salary">
+                        <i class="fas fa-money-bill-wave"></i>
+                        Salario promedio: $3.5M - $7M
+                    </div>
+                    <button class="btn btn-primary career-details" data-career="economia">Ver Plan de Estudios</button>
+                </div>
+
+                <!-- Humanidades -->
+                <div class="career-card" data-category="humanidades">
+                    <div class="career-icon">
+                        <i class="fas fa-scale-balanced"></i>
+                    </div>
+                    <h3>Derecho</h3>
+                    <p>Ciencias jurídicas, litigio estratégico y asesoría legal con formación ética y crítica.</p>
+                    <div class="career-info">
+                        <span class="duration"><i class="fas fa-clock"></i> 5 años</span>
+                        <span class="modality"><i class="fas fa-graduation-cap"></i> Presencial</span>
+                    </div>
+                    <div class="career-salary">
+                        <i class="fas fa-money-bill-wave"></i>
+                        Salario promedio: $3M - $10M
+                    </div>
+                    <button class="btn btn-primary career-details" data-career="derecho">Ver Plan de Estudios</button>
+                </div>
+
+                <div class="career-card" data-category="humanidades">
+                    <div class="career-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Psicología</h3>
+                    <p>Comportamiento humano, salud mental e intervención psicosocial en diversos contextos.</p>
+                    <div class="career-info">
+                        <span class="duration"><i class="fas fa-clock"></i> 5 años</span>
+                        <span class="modality"><i class="fas fa-graduation-cap"></i> Presencial</span>
+                    </div>
+                    <div class="career-salary">
+                        <i class="fas fa-money-bill-wave"></i>
+                        Salario promedio: $2.8M - $5.5M
+                    </div>
+                    <button class="btn btn-primary career-details" data-career="psicologia">Ver Plan de Estudios</button>
+                </div>
+            </div>
+
+            <div class="section-footer">
+                <button class="btn btn-outline" id="ver-mas-carreras">Explorar 200+ Carreras</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cursos y Especializaciones Section -->
+    <section id="cursos" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Cursos y Especializaciones</h2>
+            <p class="section-subtitle">Más de 800 programas de formación técnica, tecnológica y de especialización</p>
+
+            <div class="courses-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="tecnicos">Cursos Técnicos</button>
+                    <button class="tab-btn" data-tab="tecnologos">Programas Tecnológicos</button>
+                    <button class="tab-btn" data-tab="especializaciones">Especializaciones</button>
+                    <button class="tab-btn" data-tab="diplomados">Diplomados</button>
+                </div>
+
+                <div class="tab-content active" id="tecnicos">
+                    <div class="courses-grid">
+                        <div class="course-card">
+                            <div class="course-badge">Más Demandado</div>
+                            <h3>Técnico en Desarrollo de Software</h3>
+                            <p>Formación en programación, bases de datos y desarrollo web full-stack. Incluye proyectos reales.</p>
+                            <div class="course-meta">
+                                <span><i class="fas fa-clock"></i> 12 meses (1,800 horas)</span>
+                                <span><i class="fas fa-play-circle"></i> Modalidad Virtual</span>
+                                <span><i class="fas fa-certificate"></i> Certificación oficial</span>
+                            </div>
+                            <div class="course-skills">
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">SQL</span>
+                                <span class="skill-tag">React</span>
+                            </div>
+                            <div class="course-actions">
+                                <button class="btn btn-primary course-info" data-course="tecnico-software">Ver Contenido</button>
+                                <button class="btn btn-outline course-save">
+                                    <i class="far fa-bookmark"></i> Guardar
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="course-card">
+                            <h3>Técnico en Marketing Digital</h3>
+                            <p>Estrategias digitales, SEO, redes sociales, publicidad online y análisis de métricas.</p>
+                            <div class="course-meta">
+                                <span><i class="fas fa-clock"></i> 10 meses (1,500 horas)</span>
+                                <span><i class="fas fa-play-circle"></i> Modalidad Virtual</span>
+                                <span><i class="fas fa-certificate"></i> Certificación oficial</span>
+                            </div>
+                            <div class="course-skills">
+                                <span class="skill-tag">SEO</span>
+                                <span class="skill-tag">Google Ads</span>
+                                <span class="skill-tag">Social Media</span>
+                                <span class="skill-tag">Analytics</span>
+                            </div>
+                            <div class="course-actions">
+                                <button class="btn btn-primary course-info" data-course="tecnico-marketing">Ver Contenido</button>
+                                <button class="btn btn-outline course-save">
+                                    <i class="far fa-bookmark"></i> Guardar
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="course-card">
+                            <h3>Técnico en Contabilidad</h3>
+                            <p>Gestión contable, impuestos, nómina y software especializado para empresas.</p>
+                            <div class="course-meta">
+                                <span><i class="fas fa-clock"></i> 14 meses (2,000 horas)</span>
+                                <span><i class="fas fa-building"></i> Modalidad Presencial</span>
+                                <span><i class="fas fa-certificate"></i> Certificación oficial</span>
+                            </div>
+                            <div class="course-skills">
+                                <span class="skill-tag">Contabilidad</span>
+                                <span class="skill-tag">Impuestos</span>
+                                <span class="skill-tag">Nómina</span>
+                                <span class="skill-tag">Software SIEGA</span>
+                            </div>
+                            <div class="course-actions">
+                                <button class="btn btn-primary course-info" data-course="tecnico-contabilidad">Ver Contenido</button>
+                                <button class="btn btn-outline course-save">
+                                    <i class="far fa-bookmark"></i> Guardar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="tecnologos">
+                    <div class="courses-grid">
+                        <div class="course-card">
+                            <div class="course-badge">Alta Empleabilidad</div>
+                            <h3>Tecnología en Desarrollo de Software</h3>
+                            <p>Formación avanzada en ingeniería de software, arquitectura de sistemas y desarrollo empresarial.</p>
+                            <div class="course-meta">
+                                <span><i class="fas fa-clock"></i> 24 meses (3,600 horas)</span>
+                                <span><i class="fas fa-building"></i> Modalidad Presencial</span>
+                                <span><i class="fas fa-certificate"></i> Título Tecnólogo</span>
+                            </div>
+                            <div class="course-skills">
+                                <span class="skill-tag">Java</span>
+                                <span class="skill-tag">C#</span>
+                                <span class="skill-tag">Bases de Datos</span>
+                                <span class="skill-tag">Arquitectura</span>
+                            </div>
+                            <div class="course-actions">
+                                <button class="btn btn-primary course-info" data-course="tecnologo-software">Ver Contenido</button>
+                                <button class="btn btn-outline course-save">
+                                    <i class="far fa-bookmark"></i> Guardar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="certification-info">
+                <div class="certification-card">
+                    <i class="fas fa-award"></i>
+                    <h3>Certificaciones con Validez Oficial</h3>
+                    <p>Todos nuestros programas cuentan con certificación reconocida por el Ministerio de Educación y tienen validez nacional e internacional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Becas y Financiamiento Section -->
+    <section id="becas" class="section">
+        <div class="container">
+            <h2 class="section-title">Becas y Financiamiento</h2>
+            <p class="section-subtitle">324 oportunidades de financiamiento para que puedas estudiar sin barreras económicas</p>
+
+            <div class="scholarships-grid">
+                <div class="scholarship-card">
+                    <div class="scholarship-header">
+                        <h3>Beca Excelencia Académica</h3>
+                        <span class="scholarship-badge">Hasta 100%</span>
+                    </div>
+                    <p>Para estudiantes con promedio superior a 4.5/5.0 en los últimos dos años académicos.</p>
+                    <div class="scholarship-details">
+                        <div class="detail">
+                            <i class="fas fa-calendar"></i>
+                            <span>Convocatoria: 15 Ene - 30 Nov 2024</span>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-university"></i>
+                            <span>45 universidades aliadas</span>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-users"></i>
+                            <span>500 becas disponibles</span>
+                        </div>
+                    </div>
+                    <div class="scholarship-requirements">
+                        <h4>Requisitos:</h4>
+                        <ul>
+                            <li>Promedio académico ≥ 4.5</li>
+                            <li>Pruebas Saber 11 ≥ 350 puntos</li>
+                            <li>Cartas de recomendación</li>
+                            <li>Ensayo de motivación</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-primary scholarship-apply" data-scholarship="excelencia">Aplicar Ahora</button>
+                </div>
+
+                <div class="scholarship-card">
+                    <div class="scholarship-header">
+                        <h3>Beca Deportiva</h3>
+                        <span class="scholarship-badge">Hasta 80%</span>
+                    </div>
+                    <p>Para deportistas de alto rendimiento con reconocimientos a nivel departamental o nacional.</p>
+                    <div class="scholarship-details">
+                        <div class="detail">
+                            <i class="fas fa-calendar"></i>
+                            <span>Convocatoria: 1 Mar - 15 Dic 2024</span>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-university"></i>
+                            <span>32 universidades aliadas</span>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-users"></i>
+                            <span>150 becas disponibles</span>
+                        </div>
+                    </div>
+                    <div class="scholarship-requirements">
+                        <h4>Requisitos:</h4>
+                        <ul>
+                            <li>Certificado deportivo oficial</li>
+                            <li>Participación en competencias</li>
+                            <li>Promedio académico ≥ 3.8</li>
+                            <li>Compromiso deportivo continuo</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-primary scholarship-apply" data-scholarship="deportiva">Aplicar Ahora</button>
+                </div>
+
+                <div class="scholarship-card">
+                    <div class="scholarship-header">
+                        <h3>Beca SENA - Gratuita</h3>
+                        <span class="scholarship-badge">100%</span>
+                    </div>
+                    <p>Programas técnicos y tecnológicos completamente gratuitos en todos los centros del SENA.</p>
+                    <div class="scholarship-details">
+                        <div class="detail">
+                            <i class="fas fa-calendar"></i>
+                            <span>Convocatoria permanente</span>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-university"></i>
+                            <span>117 centros a nivel nacional</span>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-users"></i>
+                            <span>+50,000 cupos anuales</span>
+                        </div>
+                    </div>
+                    <div class="scholarship-requirements">
+                        <h4>Requisitos:</h4>
+                        <ul>
+                            <li>Bachiller académico</li>
+                            <li>Registro en SOFIA PLUS</li>
+                            <li>Documento de identidad</li>
+                            <li>No tener título profesional</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-primary scholarship-apply" data-scholarship="sena">Aplicar Ahora</button>
+                </div>
+            </div>
+
+            <div class="financial-tools">
+                <h3>Calculadora de Financiamiento Educativo</h3>
+                <p>Simula diferentes escenarios de financiamiento para tu programa educativo</p>
+                
+                <div class="calculator">
+                    <div class="calculator-inputs">
+                        <div class="input-group">
+                            <label>Valor total del programa</label>
+                            <input type="number" id="program-value" placeholder="Ej: 15,000,000" value="15000000">
+                        </div>
+                        <div class="input-group">
+                            <label>Porcentaje de beca</label>
+                            <input type="range" id="scholarship-percent" min="0" max="100" value="50">
+                            <span id="percent-value">50%</span>
+                        </div>
+                        <div class="input-group">
+                            <label>Meses de financiación</label>
+                            <select id="financing-months">
+                                <option value="12">12 meses</option>
+                                <option value="24" selected>24 meses</option>
+                                <option value="36">36 meses</option>
+                                <option value="48">48 meses</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="calculator-result">
+                        <h4>Resumen de Financiamiento</h4>
+                        <div class="result-item">
+                            <span>Valor con beca:</span>
+                            <span id="final-value">$7,500,000</span>
+                        </div>
+                        <div class="result-item">
+                            <span>Ahorro total:</span>
+                            <span id="savings">$7,500,000</span>
+                        </div>
+                        <div class="result-item highlight">
+                            <span>Cuota mensual estimada:</span>
+                            <span id="monthly-payment">$312,500</span>
+                        </div>
+                        <div class="result-item">
+                            <span>Tasa de interés:</span>
+                            <span>0.89% MV (Educativo)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="additional-funding">
+                <h3>Otras Opciones de Financiamiento</h3>
+                <div class="funding-options">
+                    <div class="funding-option">
+                        <i class="fas fa-hand-holding-usd"></i>
+                        <h4>ICETEX</h4>
+                        <p>Créditos educativos con tasas preferenciales y periodos de gracia</p>
+                    </div>
+                    <div class="funding-option">
+                        <i class="fas fa-building"></i>
+                        <h4>Financiación Directa</h4>
+                        <p>Planes de pago directamente con las instituciones educativas</p>
+                    </div>
+                    <div class="funding-option">
+                        <i class="fas fa-briefcase"></i>
+                        <h4>Préstamos Empresariales</h4>
+                        <p>Financiación a través de tu empresa o la de tus padres</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programas SENA Section -->
+    <section id="sena" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Programas SENA</h2>
+            <p class="section-subtitle">Formación técnica y tecnológica 100% gratuita con alta empleabilidad</p>
+
+            <div class="sena-features">
+                <div class="feature">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Formación Completamente Gratuita</h3>
+                    <p>Todos los programas son 100% gratuitos, incluyendo materiales y certificaciones</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>Enfoque Práctico y Laboral</h3>
+                    <p>Programas diseñados según necesidades del mercado laboral actual</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Cobertura Nacional</h3>
+                    <p>117 centros de formación en todos los departamentos del país</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Alta Empleabilidad</h3>
+                    <p>85% de egresados consiguen empleo en los primeros 6 meses</p>
+                </div>
+            </div>
+
+            <div class="sena-programs">
+                <h3>Programas Tecnológicos Destacados</h3>
+                <div class="programs-grid">
+                    <div class="program-card">
+                        <h4>Tecnología en Análisis y Desarrollo de Software</h4>
+                        <p>Formación en desarrollo de aplicaciones empresariales, bases de datos y arquitectura de software.</p>
+                        <div class="program-info">
+                            <span><i class="fas fa-clock"></i> 24 meses (3,600 horas)</span>
+                            <span><i class="fas fa-users"></i> 40 cupos por cohorte</span>
+                            <span><i class="fas fa-map-marker-alt"></i> 65 centros disponibles</span>
+                        </div>
+                        <div class="program-skills">
+                            <span>Java</span>
+                            <span>.NET</span>
+                            <span>SQL Server</span>
+                            <span>Metodologías Ágiles</span>
+                        </div>
+                        <button class="btn btn-primary program-details" data-program="software-sena">Ver Programa Completo</button>
+                    </div>
+
+                    <div class="program-card">
+                        <h4>Tecnología en Gestión Empresarial</h4>
+                        <p>Formación en administración, contabilidad, marketing y gestión de proyectos empresariales.</p>
+                        <div class="program-info">
+                            <span><i class="fas fa-clock"></i> 24 meses (3,600 horas)</span>
+                            <span><i class="fas fa-users"></i> 35 cupos por cohorte</span>
+                            <span><i class="fas fa-map-marker-alt"></i> 89 centros disponibles</span>
+                        </div>
+                        <div class="program-skills">
+                            <span>Contabilidad</span>
+                            <span>Marketing</span>
+                            <span>Gestión de Proyectos</span>
+                            <span>Análisis Financiero</span>
+                        </div>
+                        <button class="btn btn-primary program-details" data-program="gestion-sena">Ver Programa Completo</button>
+                    </div>
+
+                    <div class="program-card">
+                        <h4>Tecnología en Diseño de Modas</h4>
+                        <p>Formación en diseño, patronaje, confección y gestión de colecciones de moda.</p>
+                        <div class="program-info">
+                            <span><i class="fas fa-clock"></i> 24 meses (3,600 horas)</span>
+                            <span><i class="fas fa-users"></i> 25 cupos por cohorte</span>
+                            <span><i class="fas fa-map-marker-alt"></i> 28 centros disponibles</span>
+                        </div>
+                        <div class="program-skills">
+                            <span>Diseño de Modas</span>
+                            <span>Patronaje</span>
+                            <span>Textiles</span>
+                            <span>Marketing de Moda</span>
+                        </div>
+                        <button class="btn btn-primary program-details" data-program="modas-sena">Ver Programa Completo</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sena-cta">
+                <div class="cta-content">
+                    <h3>¿Listo para empezar tu formación en el SENA?</h3>
+                    <p>Regístrate en SOFIA PLUS y encuentra el programa perfecto para tu futuro profesional</p>
+                    <div class="cta-actions">
+                        <button class="btn btn-primary btn-large" id="sena-register">Registrarse en SOFIA PLUS</button>
+                        <button class="btn btn-outline btn-large" id="sena-guide">Descargar Guía Completa</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Test Vocacional Section -->
+    <section id="test" class="section">
+        <div class="container">
+            <h2 class="section-title">Test Vocacional</h2>
+            <p class="section-subtitle">Descubre tu verdadera vocación profesional en solo 10 minutos</p>
+
+            <div class="vocational-test">
+                <div class="test-intro">
+                    <div class="test-info">
+                        <h3>Encuentra tu camino ideal</h3>
+                        <p>Nuestro test vocacional avanzado analiza tus intereses, habilidades y personalidad para recomendarte las carreras y programas educativos más adecuados para ti.</p>
+                        
+                        <div class="test-features">
+                            <div class="test-feature">
+                                <i class="fas fa-brain"></i>
+                                <span>Análisis de intereses profesionales</span>
+                            </div>
+                            <div class="test-feature">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>Evaluación de habilidades</span>
+                            </div>
+                            <div class="test-feature">
+                                <i class="fas fa-user"></i>
+                                <span>Perfil de personalidad</span>
+                            </div>
+                            <div class="test-feature">
+                                <i class="fas fa-briefcase"></i>
+                                <span>Proyección laboral</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="test-start">
+                        <div class="test-stats">
+                            <div class="test-stat">
+                                <span class="number">15,000+</span>
+                                <span class="label">Personas evaluadas</span>
+                            </div>
+                            <div class="test-stat">
+                                <span class="number">94%</span>
+                                <span class="label">Satisfacción</span>
+                            </div>
+                            <div class="test-stat">
+                                <span class="number">10 min</span>
+                                <span class="label">Duración promedio</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-large" id="start-test">Comenzar Test Vocacional</button>
+                        <p class="test-note">Completamente gratuito y confidencial</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="section">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <p class="section-subtitle">¿Tienes preguntas? Nuestro equipo de asesores está listo para ayudarte</p>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@rutafuturo.edu.co</p>
+                            <small>Respuesta en 24 horas</small>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+57 1 234 5678</p>
+                            <small>Lun-Vie 8:00 AM - 6:00 PM</small>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Oficina Principal</h4>
+                            <p>Carrera 15 # 88-64, Bogotá</p>
+                            <small>Edificio Platinum, Piso 8</small>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-comments"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>+57 300 123 4567</p>
+                            <small>Atención inmediata</small>
+                        </div>
+                    </div>
+
+                    <div class="social-contact">
+                        <h4>Síguenos en redes sociales</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-link" data-social="facebook"><i class="fab fa-facebook"></i></a>
+                            <a href="#" class="social-link" data-social="instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link" data-social="whatsapp"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#" class="social-link" data-social="youtube"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="social-link" data-social="linkedin"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Solicitar Asesoría Personalizada</h3>
+                    <form id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Nombre completo *</label>
+                                <input type="text" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Correo electrónico *</label>
+                                <input type="email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Teléfono *</label>
+                                <input type="tel" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Ciudad *</label>
+                                <input type="text" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Tipo de consulta *</label>
+                            <select required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="carreras">Carreras Universitarias</option>
+                                <option value="cursos">Cursos y Especializaciones</option>
+                                <option value="becas">Becas y Financiamiento</option>
+                                <option value="sena">Programas SENA</option>
+                                <option value="test">Test Vocacional</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Mensaje *</label>
+                            <textarea placeholder="Cuéntanos en qué podemos ayudarte..." rows="5" required></textarea>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="privacy-policy" required>
+                            <label for="privacy-policy">Acepto la política de privacidad y el tratamiento de datos *</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large">Enviar Solicitud</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-route"></i>
+                        <span>Ruta Futuro</span>
+                    </div>
+                    <p>Tu puerta de entrada al mundo educativo y profesional. Conectamos talento con oportunidades desde 2020.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" data-social="facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link" data-social="twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" data-social="instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" data-social="linkedin"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link" data-social="youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#carreras">Carreras Universitarias</a></li>
+                        <li><a href="#cursos">Cursos y Especializaciones</a></li>
+                        <li><a href="#becas">Becas y Financiamiento</a></li>
+                        <li><a href="#sena">Programas SENA</a></li>
+                        <li><a href="#test">Test Vocacional</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Recursos Educativos</h4>
+                    <ul>
+                        <li><a href="#">Guía Completa de Carreras</a></li>
+                        <li><a href="#">Blog Educativo</a></li>
+                        <li><a href="#">Test de Orientación</a></li>
+                        <li><a href="#">Simulador de Financiamiento</a></li>
+                        <li><a href="#">Calendario Académico 2024</a></li>
+                        <li><a href="#">Preguntas Frecuentes</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Suscríbete para recibir oportunidades educativas, becas y consejos profesionales</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Tu correo electrónico">
+                        <button class="btn btn-primary">Suscribirse</button>
+                    </div>
+                    <div class="app-download">
+                        <p>Descarga nuestra app</p>
+                        <div class="app-buttons">
+                            <button class="btn btn-outline btn-small">
+                                <i class="fab fa-google-play"></i>
+                                Google Play
+                            </button>
+                            <button class="btn btn-outline btn-small">
+                                <i class="fab fa-apple"></i>
+                                App Store
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-links">
+                    <a href="#">Términos y Condiciones</a>
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Cookies</a>
+                    <a href="#">Aviso Legal</a>
+                </div>
+                <p>&copy; 2024 Ruta Futuro. Todos los derechos reservados. | NIT: 901.234.567-8</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div id="modal-body">
+                <!-- Contenido dinámico del modal -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
